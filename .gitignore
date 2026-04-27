@@ -1,0 +1,8 @@
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfplan
+lambda/lambda.zip
+terraform.tfvars
+
+
